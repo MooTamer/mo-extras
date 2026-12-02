@@ -32,3 +32,7 @@ A marketplace of third-party plugins, each referenced at a pinned commit. Nothin
 | andrej-karpathy-skills | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | `2c606141936f` | none stated |
 | security-audit | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | `c1c8a8c14710` | MIT |
 | reanimate | [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) | `3f7a55a2986a` | MIT |
+| mattpocock-skills | [mattpocock/skills](https://github.com/mattpocock/skills) | `fe3b143d813e` | MIT |
+| replica-skill | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | `77c9436fb3d1` | MIT |
+| instagram-agent | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | `d03c56bb598b` | MIT |
+| lemo-opuscar | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | `439b98af08b0` | MIT code; CC BY-NC 4.0 docs, the SKILL.md included |
